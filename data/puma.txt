@@ -1,0 +1,2 @@
+1|PUMA|red|M|Shirt
+2|PUMA|blue|L|Shoe
